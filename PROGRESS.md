@@ -4,3 +4,5 @@
 - [x] Day 1: Git initialization, RHEL 9 repository management, and SELinux-hardened Apache web server on port 8080
 - [x] Day 2: Network configuration (`nmcli`), DNS resolution verification (`getent`, `/etc/resolv.conf`), and `firewalld` port 8080 validation
 - [x] Day 3: Ed25519 SSH key authentication, `sshd` drop-in hardening (`PermitRootLogin no`, `MaxAuthTries 3`), `firewalld` rich rules, and multi-account GitHub SSH config
+- [x] Day 4: SELinux context management (`semanage fcontext`, `restorecon`), custom `systemd` service creation, and `journalctl` log verification
+- [x] Day 5: Defensive Bash scripting (`set -euo pipefail`), automated node health/security auditing (`fde-node-audit.sh`), and `cron` scheduling
