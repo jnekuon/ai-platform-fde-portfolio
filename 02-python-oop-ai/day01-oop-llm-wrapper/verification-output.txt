@@ -1,0 +1,7 @@
+[vLLM-Local | llama-3-8b] Processed prompt (27 chars, 450 tokens)
+[vLLM-Local | llama-3-8b] Processed prompt (26 chars, 300 tokens)
+[Vertex-AI | gemini-2.5-pro] Processed prompt (43 chars, 1200 tokens)
+
+--- Usage Summaries ---
+Model: llama-3-8b (vLLM-Local) | Requests: 2 | Tokens: 750 | Total Cost: $0.000150
+Model: gemini-2.5-pro (Vertex-AI) | Requests: 1 | Tokens: 1200 | Total Cost: $0.004200

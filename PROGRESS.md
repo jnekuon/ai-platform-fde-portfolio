@@ -6,3 +6,6 @@
 - [x] Day 3: Ed25519 SSH key authentication, `sshd` drop-in hardening (`PermitRootLogin no`, `MaxAuthTries 3`), `firewalld` rich rules, and multi-account GitHub SSH config
 - [x] Day 4: SELinux context management (`semanage fcontext`, `restorecon`), custom `systemd` service creation, and `journalctl` log verification
 - [x] Day 5: Defensive Bash scripting (`set -euo pipefail`), automated node health/security auditing (`fde-node-audit.sh`), and `cron` scheduling
+
+## Phase 2: Object-Oriented Python for AI Engineering
+- [x] Day 1: Python virtual environments (`.venv`), type hints, and OOP `LLMModel` class implementation (`__init__`, `self`, stateful methods)
