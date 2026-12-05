@@ -1,0 +1,6 @@
+Local VLLM (llama-3-8b on port 8000) answered: Check systemd status
+Cloud API (gemini-2.5-pro in us-central1) answered: Summarize incident report
+
+--- Inherited Parent Summaries ---
+[llama-3-8b] Total tokens used: 150
+[gemini-2.5-pro] Total tokens used: 300

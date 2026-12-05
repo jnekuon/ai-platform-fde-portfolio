@@ -14,3 +14,4 @@
 - [ ] Phase 2 Security Gate: `gitleaks` secret scanning, `bandit` SAST, and `pip-audit` in GitHub Actions
 - [ ] Phase 5 Security Gate: `checkov` Terraform IaC scanning and `trivy` container image scanning
 - [ ] Weeks 11–13 (CKS Sprint): Cluster hardening, Pod Security Admission, NetworkPolicies, `Falco` runtime security, and Certified Kubernetes Security Specialist (CKS) exam
+- [x] Day 2: OOP inheritance (`BaseLLM` parent class, `LocalVLLM` & `CloudLLM` child classes, `super().__init__()`)
